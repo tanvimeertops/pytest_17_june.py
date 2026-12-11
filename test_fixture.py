@@ -28,3 +28,11 @@ class Test_fixture_class:
         @pytest.mark.skipif(not feature, reason="feature is not available")
         def test_4(self):
                 print("test_4 is running")
+
+        @pytest.mark.smoke
+        def test_5(self):
+         print("this is smoke test")
+
+        @pytest.mark.wih
+        def test_6(self):
+           print("this is regression test")
